@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background -->
+  <rect width="64" height="64" rx="8" fill="#1a1a2e"/>
+  
+  <!-- T-piece (purple) -->
+  <rect x="8" y="8" width="14" height="14" rx="2" fill="#9b59b6"/>
+  <rect x="8" y="8" width="14" height="3" fill="#b07cc6"/>
+  <rect x="8" y="8" width="3" height="14" fill="#b07cc6"/>
+  <rect x="22" y="8" width="14" height="14" rx="2" fill="#9b59b6"/>
+  <rect x="22" y="8" width="14" height="3" fill="#b07cc6"/>
+  <rect x="36" y="8" width="14" height="14" rx="2" fill="#9b59b6"/>
+  <rect x="36" y="8" width="14" height="3" fill="#b07cc6"/>
+  <rect x="36" y="8" width="3" height="14" fill="#b07cc6"/>
+  <rect x="22" y="22" width="14" height="14" rx="2" fill="#9b59b6"/>
+  <rect x="22" y="22" width="14" height="3" fill="#b07cc6"/>
+  
+  <!-- I-piece (cyan) -->
+  <rect x="8" y="42" width="14" height="14" rx="2" fill="#00d4ff"/>
+  <rect x="8" y="42" width="14" height="3" fill="#66e5ff"/>
+  <rect x="8" y="42" width="3" height="14" fill="#66e5ff"/>
+  <rect x="22" y="42" width="14" height="14" rx="2" fill="#00d4ff"/>
+  <rect x="22" y="42" width="14" height="3" fill="#66e5ff"/>
+  <rect x="36" y="42" width="14" height="14" rx="2" fill="#00d4ff"/>
+  <rect x="36" y="42" width="14" height="3" fill="#66e5ff"/>
+  
+  <!-- O-piece (yellow) - partial -->
+  <rect x="42" y="28" width="14" height="14" rx="2" fill="#f1c40f"/>
+  <rect x="42" y="28" width="14" height="3" fill="#f7dc6f"/>
+  <rect x="42" y="28" width="3" height="14" fill="#f7dc6f"/>
+</svg>
